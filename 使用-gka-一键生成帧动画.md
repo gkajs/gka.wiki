@@ -1,13 +1,8 @@
-
 <p align="center">
   <a href ="https://github.com/joeyguo/gka"><img alt="gka" src="https://user-images.githubusercontent.com/10385585/27863888-bb5e4826-61be-11e7-8994-4b19bb49bb22.png"></a>
 </p>
 <p align="center">
 简单的、高效的帧动画生成工具
-</p>
-<p align="center">
-<a href="https://www.npmjs.org/package/gka"><img src="https://img.shields.io/npm/v/gka.svg?style=flat"></a>
-<a href="https://github.com/joeyguo/gka#license"><img src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
 </p>
 
 --- 
@@ -21,7 +16,7 @@
 * **一键式 :**  图片文件批量序列化重命名，生成 css keyframes，生成帧动画预览文件
 * **性能佳 :**  支持图片压缩✓，支持`合图模式`✓，`相同帧图片复用`✓
 
-查看 [github源代码](https://github.com/joeyguo/gka)
+github 地址 [https://github.com/joeyguo/gka](https://github.com/joeyguo/gka)
 
 ## 帧动画
 
@@ -40,7 +35,7 @@
 
 如果人工去做这些的话，是相当繁琐的。一旦设计师想改一改动画，重新计算将是繁琐＋痛苦..
 
-而这些，让 [gka](https://github.com/joeyguo/gka) 去做吧！
+而这些，使用 [gka](https://github.com/joeyguo/gka) 一键式生成吧！
 
 ## gka 安装
 
@@ -118,6 +113,8 @@ $ gka -d E:\gka-test\img -p joe-
 
 ![joe](https://user-images.githubusercontent.com/10385585/27990811-501d09e2-6495-11e7-8532-f4a98a27c97d.gif)
 
+[在线地址](https://joeyguo.github.io/gka/joe/gka.html) 
+
 ## 生成帧动画 &middot; `合图模式`
 
 ```sh
@@ -166,6 +163,8 @@ $ gka -d E:\gka-test\img -p iori- -s true -f 0.08
 4.效果： 
 
 ![iori](https://user-images.githubusercontent.com/10385585/27990817-776c7546-6495-11e7-8f2b-16059ea03db8.gif)
+
+[在线地址](https://joeyguo.github.io/gka/iori/gka.html) 
 
 # Github
 
