@@ -115,7 +115,7 @@ $ gka -d E:\gka-test\img -p joe-
 
 [在线地址](https://joeyguo.github.io/gka/joe/gka.html) 
 
-## 生成帧动画 &middot; `合图模式`
+### 生成帧动画 &middot; `合图模式`
 
 ```sh
 $ gka -d [imageDirPath] -p [prefix] -s true
