@@ -40,10 +40,12 @@ github 地址 [https://github.com/joeyguo/gka](https://github.com/joeyguo/gka)
 ## gka 安装
 
 ```sh
-$ sudo npm install -g gka
+$ npm i -g gka
 ```
 
 ## gka 使用
+
+注：最新API文档见 [gka](https://github.com/gkajs/gka)
 
 ### `gka <options> <files>`
 
@@ -51,12 +53,12 @@ $ sudo npm install -g gka
 -d, --dir <string>            -d  图片文件夹地址
 -p, --prefix <string>         -p  重命名前缀
 -f, --frameduration <number>  -f  每帧时长 默认为 0.04
--i, --info <boolean>          -i  是否输出信息文件 默认 false
+-i, --info [boolean]          -i  是否输出信息文件 默认 false
 
--s, --sprites <boolean>       -s  是否开启合图模式 默认 false
+-s, --sprites [boolean]       -s  是否开启合图模式 默认 false
 -a, --algorithm <string>      -a  合图布局模式 默认 binary-tree
 
--t, --tiny <string>           -t 图片文件夹地址 压缩图片
+-m, --mini [boolean]           -t 图片文件夹地址 压缩图片
 ```
 
 ## gka 示例
@@ -64,7 +66,7 @@ $ sudo npm install -g gka
 ### 生成帧动画 &middot; `普通模式`
 
 ```sh
-$ gka -d [imageDirPath] -p [prefix] 
+$ gka [imageDirPath] -p [prefix] 
 ```
 
 1.示例参数： 
@@ -75,7 +77,7 @@ $ gka -d [imageDirPath] -p [prefix]
 2.命令
 
 ```sh
-$ gka -d E:\gka-test\img -p joe-
+$ gka E:\gka-test\img -p joe-
 ```
 
 3.结果： 
@@ -118,7 +120,7 @@ $ gka -d E:\gka-test\img -p joe-
 ### 生成帧动画 &middot; `合图模式`
 
 ```sh
-$ gka -d [imageDirPath] -p [prefix] -s true
+$ gka [imageDirPath] -p [prefix] -s true
 ```
 
 1.示例参数： 
@@ -130,7 +132,7 @@ $ gka -d [imageDirPath] -p [prefix] -s true
 2.命令
 
 ```sh
-$ gka -d E:\gka-test\img -p iori- -s true -f 0.08 
+$ gka -d E:\gka-test\img -p iori- -s -f 0.08 
 ```
 
 3.结果： 
