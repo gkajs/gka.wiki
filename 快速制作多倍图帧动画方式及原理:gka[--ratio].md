@@ -1,4 +1,4 @@
-[原文地址](https://github.com/gkajs/gka/wiki/%E5%BF%AB%E9%80%9F%E5%88%B6%E4%BD%9C%E5%A4%9A%E5%80%8D%E5%9B%BE%E5%B8%A7%E5%8A%A8%E7%94%BB%E6%96%B9%E5%BC%8F%E5%8F%8A%E5%8E%9F%E7%90%86%3Agka%5B--ratio%5D/_edit)
+[原文地址](https://github.com/gkajs/gka/wiki/%E5%BF%AB%E9%80%9F%E5%88%B6%E4%BD%9C%E5%A4%9A%E5%80%8D%E5%9B%BE%E5%B8%A7%E5%8A%A8%E7%94%BB%E6%96%B9%E5%BC%8F%E5%8F%8A%E5%8E%9F%E7%90%86:gka%5B--ratio%5D)
 
 多倍图的适配在前端开发还是比较常见的，像在 Retina 屏幕，一般会使用二倍图从而让图片保持清晰，而在开发帧动画中使用的图片实际上同样需要做这样的适配处理。gka提供一键式的制作多倍图帧动画的方式。
 
