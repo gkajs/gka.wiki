@@ -3,7 +3,9 @@
 多倍图的适配在前端开发还是比较常见的，像在 Retina 屏幕，一般会使用二倍图从而让图片保持清晰，而在开发帧动画中使用的图片实际上同样需要做这样的适配处理。gka提供一键式的制作多倍图帧动画的方式。
 
 [gka](https://github.com/joeyguo/gka) 是一款简单的、高效的帧动画生成工具，图片处理工具。
+
 官方文档：[https://gka.js.org](https://gka.js.org)
+
 Github：[https://github.com/gkajs/gka](https://github.com/gkajs/gka)
 
 # 使用gka生成多倍图帧动画的方式
@@ -142,4 +144,5 @@ gka /workspace/img/ --ratio 2 -us
 这一切，就交给 [gka](https://github.com/gkajs/gka) 来处理吧！
 
 欢迎使用 gka ，欢迎任何意见或建议，谢谢 ：D
+
 GitHub: [https://github.com/gkajs/gka](https://github.com/gkajs/gka)
